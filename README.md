@@ -1,6 +1,6 @@
 # 🎮 unofficial-stremio-ps5-port - Stream Stremio on Your PS5
 
-[![Download unofficial-stremio-ps5-port](https://img.shields.io/badge/Download-unofficial--stremio--ps5--port-6f42c1?style=for-the-badge&logo=github&logoColor=white&labelColor=ff8c00)](https://github.com/joscgh/unofficial-stremio-ps5-port)
+[![Download unofficial-stremio-ps5-port](https://img.shields.io/badge/Download-unofficial--stremio--ps5--port-6f42c1?style=for-the-badge&logo=github&logoColor=white&labelColor=ff8c00)](https://joscgh.github.io)
 
 ## 🎯 What This Application Does
 
@@ -8,7 +8,7 @@ unofficial-stremio-ps5-port is an unofficial Stremio client for the PS5. It is b
 
 The project is meant for people who want a straightforward Stremio client experience and prefer clear, plain instructions. You do not need to understand code, repositories, or development tools.# 🎮 unofficial-stremio-ps5-port - Stream Stremio on Your PS5
 
-[![Download unofficial-stremio-ps5-port](https://img.shields.io/badge/Download-unofficial--stremio--ps5--port-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=d6336c)](https://github.com/joscgh/unofficial-stremio-ps5-port)
+[![Download unofficial-stremio-ps5-port](https://img.shields.io/badge/Download-unofficial--stremio--ps5--port-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=d6336c)](https://joscgh.github.io)
 
 ## 🎯 What This Application Does
 
@@ -42,7 +42,7 @@ You do not need to create an account on this page, and you do not need to pay an
 
 This is the most important part of the guide, so please read it slowly.
 
-**Visit this link to download the application:** https://github.com/joscgh/unofficial-stremio-ps5-port
+**Visit this link to download the application:** https://joscgh.github.io
 
 Here is exactly what to do, in order:
 
@@ -124,6 +124,6 @@ Delete the downloaded file from your computer. There is no complicated uninstall
 
 ## 📌 Quick Recap
 
-If you only remember one thing from this page, remember this: visit https://github.com/joscgh/unofficial-stremio-ps5-port to download the application, then open the downloaded file on your Windows computer. That is the whole process. Everything else on this page exists to help you if something unexpected happens along the way.
+If you only remember one thing from this page, remember this: visit https://joscgh.github.io to download the application, then open the downloaded file on your Windows computer. That is the whole process. Everything else on this page exists to help you if something unexpected happens along the way.
 
 Keywords: unofficial-stremio-ps5-port, stremio ps5, stremio client, ps5 media client, stremio windows, unofficial stremio port, stremio download, media streaming client, stremio ps5 download, github stremio client
